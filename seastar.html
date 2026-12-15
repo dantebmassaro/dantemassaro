@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SeaSTAR | Dante Massaro</title>
+  <meta name="description" content="SeaSTAR (Submersible Technology for Aquatic Research) is a low-cost, tethered underwater robot built by a student team to collect live sensor data and water samples.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .wide { max-width: 72rem; }
+
+    .back {
+      font-family: var(--display);
+      font-size: 0.95rem;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .back:hover { color: var(--ink); }
+
+    .project-head { padding: 1rem 0 2rem; }
+    .project-head h1 {
+      font-family: var(--display);
+      font-weight: 800;
+      font-stretch: 75%;
+      font-size: clamp(3.25rem, 11vw, 6.5rem);
+      line-height: 0.95;
+      letter-spacing: -0.035em;
+      margin: 1.25rem 0 0.75rem;
+    }
+    .project-head .sub {
+      font-size: clamp(1.25rem, 3vw, 1.6rem);
+      line-height: 1.35;
+      margin: 0 0 0.6rem;
+    }
+    .project-head .meta {
+      font-family: var(--display);
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .cover { margin: 0 0 1rem; }
+    .cover img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      object-position: 50% 78%;
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    @media (max-width: 40rem) {
+      .cover img { aspect-ratio: 4 / 3; }
+    }
+
+    /* Key numbers */
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+      gap: 1.5rem 2rem;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .specs div { display: flex; flex-direction: column-reverse; }
+    .specs dt {
+      font-family: var(--display);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .specs dd {
+      margin: 0;
+      font-family: var(--display);
+      font-weight: 800;
+      font-size: 2.1rem;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    /* Subsystems */
+    .systems {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+      gap: 2rem 3rem;
+    }
+    .systems h3 {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      margin: 0 0 0.35rem;
+    }
+    .systems p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    /* Poster */
+    .poster { margin: 0; }
+    .poster img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--rule);
+    }
+    .poster figcaption,
+    .gallery figcaption {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-top: 0.6rem;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .gallery figure { margin: 0; }
+    .gallery a { display: block; cursor: zoom-in; }
+    .gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    /* Lightbox */
+    dialog {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      max-width: min(92vw, 1200px);
+      max-height: 94vh;
+      overflow: visible;
+    }
+    dialog::backdrop { background: rgba(10, 15, 22, 0.88); }
+    dialog img {
+      display: block;
+      max-width: 100%;
+      max-height: 78vh;
+      margin: 0 auto;
+      border-radius: 6px;
+    }
+    dialog .cap {
+      color: #e8edf3;
+      text-align: center;
+      font-size: 1rem;
+      margin: 0.75rem 0 0;
+    }
+    dialog .close {
+      display: block;
+      margin: 0.75rem auto 0;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 1rem;
+      background: var(--accent);
+      color: var(--accent-ink);
+      border: 0;
+      border-radius: 999px;
+      padding: 0.5rem 1.3rem;
+      cursor: pointer;
+    }
+
+    .team-list { margin: 0 0 1.1rem; }
+  </style>
+</head>
+<body>
+
+  <header class="site">
+    <div class="wrap wide">
+      <a class="mark" href="index.html">Dante Massaro</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap wide">
+
+      <div class="project-head">
+        <a class="back" href="index.html#projects">All projects</a>
+        <h1>SeaSTAR</h1>
+        <p class="sub">Submersible Technology for Aquatic Research</p>
+        <p class="meta">UC Santa Cruz capstone project · 2026 · Team of five</p>
+      </div>
+
+      <figure class="cover">
+        <img src="images/seastar-cover.jpg" width="1600" height="1956" fetchpriority="high"
+             alt="SeaSTAR, a yellow PVC-framed underwater robot with a clear pressure housing, sitting on a dock with boats moored in the marina behind it.">
+      </figure>
+
+      <section id="overview">
+        <h2>Overview</h2>
+        <p>
+          SeaSTAR is a low-cost remotely operated vehicle (ROV) built by a team of five students.
+          It’s driven from the surface over a tether, streams live 1080p video, and reports depth,
+          temperature, and leak-detection data through a single ROS 2 pipeline.
+        </p>
+        <p>
+          Commercial scientific ROVs start around $5,000, and sending divers to collect water samples
+          at depth carries real safety risks. Cheaper ROVs usually lack the integrated sensors needed
+          for meaningful data collection. SeaSTAR was built to close that gap for about $1,600, less
+          than half the price of the most affordable commercial ROV on the market.
+        </p>
+
+        <dl class="specs">
+          <div><dt>Max depth</dt><dd>30 m</dd></div>
+          <div><dt>Build cost</dt><dd>$1,600</dd></div>
+          <div><dt>Operating cycle</dt><dd>1 hr</dd></div>
+          <div><dt>Water sample</dt><dd>250 mL</dd></div>
+          <div><dt>Depth accuracy</dt><dd>±0.5 m</dd></div>
+          <div><dt>Live video</dt><dd>1080p</dd></div>
+        </dl>
+      </section>
+
+      <section id="role">
+        <h2>My role</h2>
+        <p>
+          [Describe what you worked on in a short paragraph: for example the control software,
+          sensor fusion, thruster layout, electronics, or testing.]
+        </p>
+      </section>
+
+      <section id="systems">
+        <h2>How it works</h2>
+        <div class="systems">
+          <div>
+            <h3>Propulsion</h3>
+            <p>Thrusters give control over five degrees of freedom, and sensor fusion helps keep the vehicle balanced. Top speed is about 0.5 m/s.</p>
+          </div>
+          <div>
+            <h3>Sensing</h3>
+            <p>Depth and temperature sensors provide live environmental monitoring, while internal leak sensors protect the electronics.</p>
+          </div>
+          <div>
+            <h3>Navigation</h3>
+            <p>Dual 1000-lumen LED lights and a 1080p camera give the operator a clear live view from the surface.</p>
+          </div>
+          <div>
+            <h3>Water sampling</h3>
+            <p>An electromechanically actuated Niskin bottle collects a 250 mL sample on command, ready for lab analysis once the vehicle is back on the surface.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="poster">
+        <h2>Project poster</h2>
+        <figure class="poster">
+          <a href="images/seastar-poster.webp" target="_blank" rel="noopener">
+            <img src="images/seastar-poster.webp" width="2500" height="1875" loading="lazy"
+                 alt="SeaSTAR project poster. It covers the need for low-cost research ROVs, the sensor, navigation, water sampling and propulsion systems, a five-step mission cycle from deployment to analysis, and key specifications including 30 m max depth and a $1,600 total cost.">
+          </a>
+          <figcaption>Click the poster to open it full size.</figcaption>
+        </figure>
+      </section>
+
+      <section id="photos">
+        <h2>Photos</h2>
+        <ul class="gallery">
+          <li>
+            <figure>
+              <a href="images/seastar-pool-test.jpg">
+                <img src="images/seastar-pool-test.jpg" width="1600" height="1192" loading="lazy"
+                     style="object-position: 50% 50%;"
+                     alt="Five team members standing at the edge of a swimming pool, holding the SeaSTAR vehicle and a coil of tether.">
+              </a>
+              <figcaption>Pool test day with the team</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <a href="images/seastar-submerged.jpg">
+                <img src="images/seastar-submerged.jpg" width="1400" height="2046" loading="lazy"
+                     style="object-position: 55% 50%;"
+                     alt="SeaSTAR just under the water surface with its tether trailing behind it.">
+              </a>
+              <figcaption>Just below the surface, tether trailing</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <a href="images/seastar-dock-surface.jpg">
+                <img src="images/seastar-dock-surface.jpg" width="1800" height="810" loading="lazy"
+                     style="object-position: 52% 50%;"
+                     alt="SeaSTAR at the water surface next to a floating dock, with its thrusters churning the water.">
+              </a>
+              <figcaption>Running at the surface beside the dock</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </section>
+
+      <section id="team">
+        <h2>Team</h2>
+        <p class="team-list">
+          Kimberly Camanero, Cristo Chavira, Jose Machon, Dante Massaro, and Alex Rochelle.
+        </p>
+        <p>
+          Thanks to Koushik Devarajan, Patrick Daniel, Stephen C. Petersen, Timothy Litvin, and BELS
+          for their support.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap wide">
+      © <span id="year">2026</span> Dante Massaro
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Photo viewer">
+    <img src="" alt="">
+    <p class="cap"></p>
+    <button class="close" type="button">Close</button>
+  </dialog>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Gallery lightbox. Without JavaScript, the links just open the full image.
+    (function () {
+      var dlg = document.getElementById("lightbox");
+      if (!dlg || typeof dlg.showModal !== "function") return;
+      var img = dlg.querySelector("img");
+      var cap = dlg.querySelector(".cap");
+
+      document.querySelectorAll(".gallery a").forEach(function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          var thumb = a.querySelector("img");
+          img.src = a.href;
+          img.alt = thumb.alt;
+          cap.textContent = a.parentElement.querySelector("figcaption").textContent;
+          dlg.showModal();
+        });
+      });
+
+      dlg.addEventListener("click", function (e) {
+        if (e.target === dlg) dlg.close();
+      });
+      dlg.querySelector(".close").addEventListener("click", function () {
+        dlg.close();
+      });
+    })();
+  </script>
+</body>
+</html>

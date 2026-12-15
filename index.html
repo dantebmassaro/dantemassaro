@@ -1,114 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dante Massaro — Robotics &amp; Controls Engineer</title>
-<meta name="description" content="Dante Massaro — Robotics and controls engineer working on flight controls, autonomous systems, and hardware/software integration.">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dante Massaro | Flight and Propulsion Controls Engineer</title>
+  <meta name="description" content="Personal website of Dante Massaro, an Integrated Flight and Propulsion Control Systems Engineer at Joby Aviation in Santa Cruz, California.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<div class="topbar">
-  <a href="index.html" class="brand">Dante Massaro</a>
-  <button class="topbar-toggle" aria-expanded="false">Menu</button>
-</div>
-<nav class="topbar-menu">
-  <a href="index.html" class="active">Home</a>
-  <a href="about.html">About</a>
-  <a href="projects.html">Projects</a>
-</nav>
-
-<div class="shell">
-
-  <aside class="sidebar">
-    <div class="sidebar-top">
-      <a href="index.html" class="brand">Dante Massaro</a>
-      <span class="role">Integrated Flight and Propulsion Control System Intern, Joby Aviation</span>
-      <ul class="sidebar-nav">
-        <li><a href="index.html" class="active"><span class="tick"></span>Home</a></li>
-        <li><a href="about.html"><span class="tick"></span>About</a></li>
-        <li><a href="projects.html"><span class="tick"></span>Projects</a></li>
-      </ul>
+  <header class="site">
+    <div class="wrap">
+      <a class="mark" href="#top">Dante Massaro</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="sidebar-bottom">
-      Get in touch
-      <a class="contact-email" href="mailto:dantebmassaro@gmail.com">dantebmassaro@gmail.com</a>
-    </div>
-  </aside>
+  </header>
 
-  <main>
-    <div class="content">
+  <main id="top">
+    <div class="wrap">
 
-      <section class="hero">
-        <div class="kicker">Robotics &amp; Controls Engineer</div>
-        <h1>Building the systems that keep vehicles flying, sensing, and correcting course.</h1>
-        <p class="sub">
-          I work at the intersection of hardware and software — control systems, sensor
-          integration, and embedded design — with recent focus on flight controls testing
-          and automation at Joby Aviation.
+      <div class="hero">
+        <h1>Dante Massaro</h1>
+        <p class="lede">
+          I’m an Integrated Flight and Propulsion Control Systems Engineer at Joby Aviation in Santa Cruz, California.
+          I work on the control systems that connect how an electric aircraft flies with how it’s powered.
+          <em>Currently [what you’re working on or learning].</em>
         </p>
-        <div class="hero-actions">
-          <a href="projects.html" class="btn primary">View projects</a>
-          <a href="about.html" class="btn">About me</a>
-        </div>
+      </div>
 
-        <div class="loop-diagram-wrap" aria-hidden="true">
-          <svg viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg">
-            <!-- Loop path: Sense -> Estimate -> Control -> Actuate -> back to Sense -->
-            <path class="loop-line" d="M60,60 H340 Q360,60 360,80 V140 Q360,160 340,160 H140 Q120,160 120,180 V220 Q120,240 140,240 H360" />
-            <!-- arrowhead near actuate->sense return -->
-            <path class="loop-line" d="M355,235 L365,240 L355,245" />
-
-            <!-- Sense -->
-            <rect class="loop-box" x="0" y="30" width="120" height="60" rx="3"/>
-            <text class="loop-node-label" x="16" y="56">Sense</text>
-            <text class="loop-sub-label" x="16" y="72">IMU · pitot · encoders</text>
-
-            <!-- Estimate -->
-            <rect class="loop-box" x="300" y="30" width="120" height="60" rx="3"/>
-            <text class="loop-node-label" x="316" y="56">Estimate</text>
-            <text class="loop-sub-label" x="316" y="72">filtering · state</text>
-
-            <!-- Control -->
-            <rect class="loop-box" x="300" y="130" width="120" height="60" rx="3"/>
-            <text class="loop-node-label" x="316" y="156">Control</text>
-            <text class="loop-sub-label" x="316" y="172">PID · loop tuning</text>
-
-            <!-- Actuate -->
-            <rect class="loop-box" x="80" y="210" width="120" height="60" rx="3"/>
-            <text class="loop-node-label" x="96" y="236">Actuate</text>
-            <text class="loop-sub-label" x="96" y="252">inputs · surfaces</text>
-
-            <circle class="loop-pulse" r="4"/>
-          </svg>
-        </div>
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          I’m an Integrated Flight and Propulsion Control Systems Engineer at Joby Aviation in Santa Cruz,
+          California. [Add a sentence or two about the kind of problems you work on, what drew you to
+          controls and aerospace, and your background, such as school or earlier roles.]
+        </p>
+        <p>
+          Outside of work, I [hobby], [hobby], and [hobby].
+        </p>
       </section>
 
-      <div class="eyebrow-rule">
-        <span class="label">Selected projects</span>
-        <span class="rule"></span>
-      </div>
+      <section id="projects">
+        <h2>Projects</h2>
+        <ul class="projects">
+          <li>
+            <h3><a href="seastar.html">SeaSTAR</a></h3>
+            <span class="year">2026</span>
+            <p>A low-cost, tethered underwater robot built by a student team to collect live sensor data and water samples.</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/your-username/project-two">Project two</a></h3>
+            <span class="year">2025</span>
+            <p>One sentence on what it does and who it’s for.</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/your-username/project-three">Project three</a></h3>
+            <span class="year">2024</span>
+            <p>One sentence on what it does and who it’s for.</p>
+          </li>
+        </ul>
+      </section>
 
-      <div class="project-preview-grid">
-        <a class="project-preview" href="projects.html#seastar-rov">
-          <h3>SeaSTAR ROV</h3>
-          <p>Modular, low-cost submersible built for harmful algae bloom research — mechanical design and system integration lead.</p>
-        </a>
-        <a class="project-preview" href="projects.html#autonomous-mechatronics">
-          <h3>Autonomous Mechatronics Project</h3>
-          <p>Autonomous robot that locates, collects, and launches ping pong balls at retroreflective targets — mechanical and integration lead.</p>
-        </a>
-        <a class="project-preview" href="projects.html#uav-flight-simulator">
-          <h3>UAV Flight Simulator</h3>
-          <p>A ground-up small-scale UAV flight dynamics simulator — kinematics, sensor modeling, filtering, and closed-loop control.</p>
-        </a>
-      </div>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>The best way to reach me is email. I usually reply within a few days.</p>
+        <a class="button" href="mailto:you@example.com">Email me</a>
+        <ul class="links">
+          <li><a href="https://github.com/your-username">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/your-username">LinkedIn</a></li>
+        </ul>
+      </section>
 
     </div>
   </main>
-</div>
 
-<script src="js/main.js"></script>
+  <footer>
+    <div class="wrap">
+      © <span id="year">2026</span> Dante Massaro
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
