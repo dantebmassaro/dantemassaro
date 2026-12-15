@@ -99,13 +99,15 @@ nav a:hover { color: var(--ink); }
   margin: 0 0 1.75rem;
 }
 .hero p.lede {
-  font-size: clamp(1.3rem, 3vw, 1.6rem);
-  line-height: 1.45;
-  max-width: 32rem;
+  font-size: clamp(1.1rem, 2.6vw, 1.4rem);
+  line-height: 1.5;
+  max-width: 44rem;
   margin: 0;
   color: var(--ink);
 }
-.hero p.lede em { color: var(--muted); }
+.hero p.lede .line { display: block; text-wrap: balance; }
+.hero p.lede .line + .line { margin-top: 0.35rem; }
+.hero p.lede .sep { color: var(--muted); margin: 0 0.3em; }
 
 /* Sections */
 section {
