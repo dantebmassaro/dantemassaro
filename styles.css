@@ -105,7 +105,7 @@ nav a:hover { color: var(--ink); }
   margin: 0;
   color: var(--ink);
 }
-.hero p.lede .line { display: block; text-wrap: balance; }
+.hero p.lede .line { display: block; white-space: nowrap; }
 .hero p.lede .line + .line { margin-top: 0.35rem; }
 .hero p.lede .sep { color: var(--muted); margin: 0 0.3em; }
 

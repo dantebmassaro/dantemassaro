@@ -92,6 +92,25 @@
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Keep each subtext line on a single line by shrinking the text to fit.
+    (function () {
+      var lede = document.querySelector(".hero .lede");
+      if (!lede) return;
+      var lines = lede.querySelectorAll(".line");
+      function fit() {
+        var max = 22.4;
+        lede.style.fontSize = max + "px";
+        var avail = lede.clientWidth, widest = 0;
+        lines.forEach(function (l) { widest = Math.max(widest, l.scrollWidth); });
+        if (widest > avail) {
+          lede.style.fontSize = Math.max(8, max * avail / widest - 0.2) + "px";
+        }
+      }
+      fit();
+      window.addEventListener("resize", fit);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    })();
   </script>
 </body>
 </html>
